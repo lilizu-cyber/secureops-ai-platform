@@ -1,0 +1,23 @@
+---
+description: Preferred industries for examples, synthetic data, and demo scenarios
+alwaysApply: true
+---
+
+# Example & Demo Industry Focus
+
+When creating examples, synthetic datasets, demo scenarios, threat narratives, compliance
+mappings, or sales/GTM content for SecureOps AI, prefer high-demand, high-regulation verticals:
+
+- **Finance / financial services** (banks, payments, trading) — DORA, SOC 2, PCI DSS, NIS2.
+- **Healthcare** (hospital networks, EHR/EMR, PHI systems) — HIPAA, NIS2.
+- Other high-demand sectors when relevant: insurance, government/public sector, critical
+  infrastructure/utilities, manufacturing with OT/IT convergence.
+
+## How to apply
+
+- Name synthetic identities, groups, apps, and systems after these domains
+  (e.g. `SWIFT-Gateway`, `Trading-Approvers`, `EHR-System`, `PHI-Admins`, `Cerner`, `Epic`).
+- Frame risk/threat scenarios around their crown-jewel systems and segregation-of-duties needs.
+- Map compliance evidence to the frameworks those industries care about (DORA, HIPAA, NIS2,
+  SOC 2, ISO 27001, PCI DSS).
+- Avoid generic "Acme Corp" examples when a finance/healthcare equivalent is just as clear.

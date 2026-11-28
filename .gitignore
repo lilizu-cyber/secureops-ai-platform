@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+*.local
+
+# Node / frontend
+node_modules/
+web/dist/
+.vite/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker / data volumes
+infra/data/
+
+# Misc temp
+_doc_extracted.txt
+_ping.txt
+_extract.ps1
+
+# Test / build leftovers
+.coverage
+*.tsbuildinfo
